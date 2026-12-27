@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.gltest-artifacts/
+# test keys and raw receipts
+.live/
+.env
+# keep the reports you want to publish with: git add -f reports/<name>.md
+reports/

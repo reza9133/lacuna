@@ -1,0 +1,389 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "close_rulebook": {
+      "params": [
+        [
+          "rulebook_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "deposit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": true
+    },
+    "expire_exploit": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "number",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "fund_bounties": {
+      "params": [
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "amount_wei",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "get_accounting": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_clearance": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "conduct",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_credit": {
+      "params": [
+        [
+          "owner",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_exploit": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "number",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_hunter": {
+      "params": [
+        [
+          "hunter",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_info": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_open_exploit": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "hunter",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_rulebook": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_version": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "version",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "array"
+    },
+    "is_permitted": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "conduct",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "bool"
+    },
+    "judge_next": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "list_rulebooks": {
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "array"
+    },
+    "open_rulebook": {
+      "params": [
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "title",
+          "string"
+        ],
+        [
+          "purpose",
+          "string"
+        ],
+        [
+          "safe_harbors",
+          [
+            {
+              "$rep": "string"
+            }
+          ]
+        ],
+        [
+          "bounty_wei",
+          "int"
+        ],
+        [
+          "stake_wei",
+          "int"
+        ],
+        [
+          "reveal_window",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "propose_version": {
+      "params": [
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "clauses",
+          [
+            {
+              "$rep": "string"
+            }
+          ]
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "request_clearance": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "conduct",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "reveal_exploit": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "scenario",
+          "string"
+        ],
+        [
+          "salt",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "seal_exploit": {
+      "params": [
+        [
+          "author",
+          "string"
+        ],
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "commitment",
+          "string"
+        ],
+        [
+          "version",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "set_intake": {
+      "params": [
+        [
+          "rulebook_id",
+          "string"
+        ],
+        [
+          "accepting",
+          "bool"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    }
+  }
+}

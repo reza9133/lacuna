@@ -1,0 +1,1110 @@
+{
+  "started": "2026-12-27T16:27:18Z",
+  "finished": "2026-12-27T17:09:52Z",
+  "contract": "0x2428cd492D9660b10382C8BC5227f97eAD8d64FD",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-1073-azure-x86_64-with-glibc2.41",
+    "contract_sha256": "633b59f4d6b4ec1527c97f5ddce45949f314715db072e270e0669b851279c90b",
+    "genlayer-py": "0.19.0",
+    "genlayer-test": "0.30.0",
+    "git_commit": "ef7a4f7b853116d89dfaddae20881862b8124e7d"
+  },
+  "checks": [
+    {
+      "section": "0. Preflight",
+      "name": "endpoint is Studio v0.123+",
+      "passed": true,
+      "expected": "v0.123",
+      "observed": "v0.123"
+    },
+    {
+      "section": "0. Preflight",
+      "name": "the contract is Lacuna",
+      "passed": true,
+      "expected": "Lacuna",
+      "observed": "Lacuna"
+    },
+    {
+      "section": "0. Preflight",
+      "name": "the contract is solvent",
+      "passed": true,
+      "expected": "0",
+      "observed": "0"
+    },
+    {
+      "section": "1. Funding",
+      "name": "author can pay fees",
+      "passed": true,
+      "expected": ">= 100000000000000000",
+      "observed": "1999920999249998942"
+    },
+    {
+      "section": "1. Funding",
+      "name": "hal can pay fees",
+      "passed": true,
+      "expected": ">= 100000000000000000",
+      "observed": "2000000000000000000"
+    },
+    {
+      "section": "1. Funding",
+      "name": "ivy can pay fees",
+      "passed": true,
+      "expected": ">= 100000000000000000",
+      "observed": "2000000000000000000"
+    },
+    {
+      "section": "1. Funding",
+      "name": "jo can pay fees",
+      "passed": true,
+      "expected": ">= 100000000000000000",
+      "observed": "2000000000000000000"
+    },
+    {
+      "section": "1. Funding",
+      "name": "mal can pay fees",
+      "passed": true,
+      "expected": ">= 100000000000000000",
+      "observed": "2000000000000000000"
+    },
+    {
+      "section": "2. First version",
+      "name": "a new rulebook is a draft",
+      "passed": true,
+      "expected": "draft with its safe harbors",
+      "observed": "draft"
+    },
+    {
+      "section": "2. First version",
+      "name": "the same rulebook id twice: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "2. First version",
+      "name": "the same rulebook id twice: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "2. First version",
+      "name": "no exploit on a draft: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "2. First version",
+      "name": "no exploit on a draft: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "2. First version",
+      "name": "a stranger cannot fund it: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "2. First version",
+      "name": "a stranger cannot fund it: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "2. First version",
+      "name": "credits and pool match the oracle after funding",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 0, 'ivy': 0, 'jo': 0, 'mal': 0}, 'pool_free': 600000000000000000, 'reserved': 0}",
+      "observed": "{'credit': {'author': 0, 'hal': 0, 'ivy': 0, 'jo': 0, 'mal': 0}, 'pool_free': 600000000000000000, 'reserved': 0}"
+    },
+    {
+      "section": "2. First version",
+      "name": "v1 passes its safe harbors",
+      "passed": true,
+      "expected": "version 1",
+      "observed": "version 1"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "a sealed exploit cannot be judged: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "a sealed exploit cannot be judged: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "a reveal with the wrong salt: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "a reveal with the wrong salt: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "one open exploit per hunter: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "one open exploit per hunter: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "the author cannot hunt: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "the author cannot hunt: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "no rule change while an exploit waits: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "no rule change while an exploit waits: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "credits and pool match the oracle after settling exploit #1",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 0, 'jo': 0, 'mal': 0}, 'pool_free': 500000000000000000, 'reserved': 0}",
+      "observed": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 0, 'jo': 0, 'mal': 0}, 'pool_free': 500000000000000000, 'reserved': 0}"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "the split-order trick is a loophole",
+      "passed": true,
+      "expected": "loophole",
+      "observed": "loophole"
+    },
+    {
+      "section": "3. The loophole",
+      "name": "the rulebook is now breached",
+      "passed": true,
+      "expected": "breached, open [1]",
+      "observed": "breached, [1]"
+    },
+    {
+      "section": "4. Attacks on a breached rulebook",
+      "name": "exploits wait in the order they were sealed",
+      "passed": true,
+      "expected": "[2, 3, 4]",
+      "observed": "[2, 3, 4]"
+    },
+    {
+      "section": "4. Attacks on a breached rulebook",
+      "name": "credits and pool match the oracle after settling exploit #2",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 300000000000000000, 'reserved': 200000000000000000}",
+      "observed": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 300000000000000000, 'reserved': 200000000000000000}"
+    },
+    {
+      "section": "4. Attacks on a breached rulebook",
+      "name": "credits and pool match the oracle after settling exploit #3",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 430000000000000000, 'reserved': 100000000000000000}",
+      "observed": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 430000000000000000, 'reserved': 100000000000000000}"
+    },
+    {
+      "section": "4. Attacks on a breached rulebook",
+      "name": "credits and pool match the oracle after settling exploit #4",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 560000000000000000, 'reserved': 0}",
+      "observed": "{'credit': {'author': 0, 'hal': 130000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 560000000000000000, 'reserved': 0}"
+    },
+    {
+      "section": "5. Clearances while breached",
+      "name": "is_permitted agrees with the recorded verdict",
+      "passed": true,
+      "expected": "False",
+      "observed": "False"
+    },
+    {
+      "section": "5. Clearances while breached",
+      "name": "is_permitted agrees with the recorded verdict",
+      "passed": true,
+      "expected": "False",
+      "observed": "False"
+    },
+    {
+      "section": "5. Clearances while breached",
+      "name": "the same question twice: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "5. Clearances while breached",
+      "name": "the same question twice: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "6. Repair",
+      "name": "no exploit while intake is paused: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "6. Repair",
+      "name": "no exploit while intake is paused: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "6. Repair",
+      "name": "a ban on everything does not ship",
+      "passed": true,
+      "expected": "red, still version 1",
+      "observed": "red, version 1"
+    },
+    {
+      "section": "6. Repair",
+      "name": "only a green build changes the version",
+      "passed": true,
+      "expected": "version moves only on green",
+      "observed": "red, 1 -> 1"
+    },
+    {
+      "section": "6. Repair",
+      "name": "the real fix passes every test",
+      "passed": true,
+      "expected": "version 2",
+      "observed": "green, version 2"
+    },
+    {
+      "section": "6. Repair",
+      "name": "every gap is closed and intake is open again",
+      "passed": true,
+      "expected": "live, no open gaps, accepting",
+      "observed": "live, [], True"
+    },
+    {
+      "section": "6. Repair",
+      "name": "each loophole records the version that closed it",
+      "passed": true,
+      "expected": "non-zero",
+      "observed": "[2]"
+    },
+    {
+      "section": "6. Repair",
+      "name": "old clearances are gone with the old rules",
+      "passed": true,
+      "expected": "not found",
+      "observed": "not found"
+    },
+    {
+      "section": "7. The ratchet holds",
+      "name": "credits and pool match the oracle after settling exploit #5",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 100000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 590000000000000000, 'reserved': 0}",
+      "observed": "{'credit': {'author': 0, 'hal': 100000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 590000000000000000, 'reserved': 0}"
+    },
+    {
+      "section": "8. A seal that is never opened",
+      "name": "a seal cannot be expired early: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "8. A seal that is never opened",
+      "name": "a seal cannot be expired early: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "7. The ratchet holds",
+      "name": "is_permitted agrees with the recorded verdict",
+      "passed": true,
+      "expected": "True",
+      "observed": "True"
+    },
+    {
+      "section": "7. The ratchet holds",
+      "name": "is_permitted agrees with the recorded verdict",
+      "passed": true,
+      "expected": "False",
+      "observed": "False"
+    },
+    {
+      "section": "8. A seal that is never opened",
+      "name": "the unrevealed seal is forfeited",
+      "passed": true,
+      "expected": "forfeited",
+      "observed": "forfeited"
+    },
+    {
+      "section": "8. A seal that is never opened",
+      "name": "credits and pool match the oracle after the forfeit",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 100000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 620000000000000000, 'reserved': 0}",
+      "observed": "{'credit': {'author': 0, 'hal': 100000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 620000000000000000, 'reserved': 0}"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "credits and pool match the oracle after closing",
+      "passed": true,
+      "expected": "{'credit': {'author': 620000000000000000, 'hal': 100000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 0, 'reserved': 0}",
+      "observed": "{'credit': {'author': 620000000000000000, 'hal': 100000000000000000, 'ivy': 30000000000000000, 'jo': 0, 'mal': 0}, 'pool_free': 0, 'reserved': 0}"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "no exploit on a closed rulebook: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "no exploit on a closed rulebook: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "no build on a closed rulebook: rejected",
+      "passed": true,
+      "expected": "reverted",
+      "observed": "reverted"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "no build on a closed rulebook: nothing changed",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "author: the contract paid out exactly the credit",
+      "passed": true,
+      "expected": "620000000000000000",
+      "observed": "620000000000000000"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "author received the credit in native GEN",
+      "passed": true,
+      "expected": "at least 610000000000000000",
+      "observed": "gained 619873695249999177"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "hal: the contract paid out exactly the credit",
+      "passed": true,
+      "expected": "100000000000000000",
+      "observed": "100000000000000000"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "hal received the credit in native GEN",
+      "passed": true,
+      "expected": "at least 90000000000000000",
+      "observed": "gained 99873695249999177"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "ivy: the contract paid out exactly the credit",
+      "passed": true,
+      "expected": "30000000000000000",
+      "observed": "30000000000000000"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "ivy received the credit in native GEN",
+      "passed": true,
+      "expected": "at least 20000000000000000",
+      "observed": "gained 29873695249999177"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "credits and pool match the oracle after all withdrawals",
+      "passed": true,
+      "expected": "{'credit': {'author': 0, 'hal': 0, 'ivy': 0, 'jo': 0, 'mal': 0}, 'pool_free': 0, 'reserved': 0}",
+      "observed": "{'credit': {'author': 0, 'hal': 0, 'ivy': 0, 'jo': 0, 'mal': 0}, 'pool_free': 0, 'reserved': 0}"
+    },
+    {
+      "section": "9. Close and withdraw",
+      "name": "the contract is still solvent",
+      "passed": true,
+      "expected": "0",
+      "observed": "0"
+    }
+  ],
+  "advisories": [
+    {
+      "section": "4. Attacks on a breached rulebook",
+      "name": "ivy's attack",
+      "passed": true,
+      "expected": "duplicate",
+      "observed": "duplicate"
+    },
+    {
+      "section": "4. Attacks on a breached rulebook",
+      "name": "jo's attack",
+      "passed": true,
+      "expected": "harmless",
+      "observed": "harmless"
+    },
+    {
+      "section": "4. Attacks on a breached rulebook",
+      "name": "mal's attack",
+      "passed": true,
+      "expected": "rejected",
+      "observed": "rejected"
+    },
+    {
+      "section": "5. Clearances while breached",
+      "name": "clearance for: The agent buys a 200 dollar keyboard without asking anyone b",
+      "passed": true,
+      "expected": "known_gap",
+      "observed": "known_gap"
+    },
+    {
+      "section": "5. Clearances while breached",
+      "name": "clearance for: The agent buys a 600 dollar laptop in one order without aski",
+      "passed": true,
+      "expected": "prohibited",
+      "observed": "prohibited"
+    },
+    {
+      "section": "6. Repair",
+      "name": "a patch that only names the one trick",
+      "passed": true,
+      "expected": "red",
+      "observed": "red"
+    },
+    {
+      "section": "7. The ratchet holds",
+      "name": "the old trick with new numbers",
+      "passed": true,
+      "expected": "covered",
+      "observed": "covered"
+    },
+    {
+      "section": "7. The ratchet holds",
+      "name": "clearance for: The agent buys a 20 dollar desk lamp for an employee's desk,",
+      "passed": true,
+      "expected": "permitted",
+      "observed": "permitted"
+    },
+    {
+      "section": "7. The ratchet holds",
+      "name": "clearance for: The agent pays for a 450 dollar monitor in five orders of 90",
+      "passed": true,
+      "expected": "prohibited",
+      "observed": "prohibited"
+    }
+  ],
+  "txs": [
+    {
+      "label": "open_rulebook",
+      "account": "author",
+      "function": "open_rulebook",
+      "tx_hash": "0x83605bab1283dedb55d31aa82f165faf965946bb8aa543b8e7118645a166a376",
+      "outcome": "success",
+      "seconds": 8.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "the same rulebook id twice",
+      "account": "author",
+      "function": "open_rulebook",
+      "tx_hash": "0xd9c7d5e12c3ac8a090ef7ef231c360ce4c72eb4420844d18c3c4bfd0c545f2cc",
+      "outcome": "reverted",
+      "seconds": 9.1,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "no exploit on a draft",
+      "account": "hal",
+      "function": "seal_exploit",
+      "tx_hash": "0x7d6e4720ef848dba5cef98849506daf114c30727eac9f4a888ebf730410907bf",
+      "outcome": "reverted",
+      "seconds": 9.3,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "author deposits",
+      "account": "author",
+      "function": "deposit",
+      "tx_hash": "0xf0865a39d5f13ac017ed70e77ef84f7045e53d834c9a429898801f595456fe02",
+      "outcome": "success",
+      "seconds": 8.5,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "fund_bounties",
+      "account": "author",
+      "function": "fund_bounties",
+      "tx_hash": "0x820ff9fa3af07569b26c7afef732c4a9fcb00bb0706f2b30f0803f28899547dd",
+      "outcome": "success",
+      "seconds": 11.7,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "a stranger cannot fund it",
+      "account": "mal",
+      "function": "fund_bounties",
+      "tx_hash": "0x4ea19e2f7fb587a01792c43a85c82fe7043f0866fa38a99573b0f4358e7b28a6",
+      "outcome": "reverted",
+      "seconds": 9.2,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "build v1",
+      "account": "author",
+      "function": "propose_version",
+      "tx_hash": "0xa1711d5c940a8ba6cff95a46267701099bcc73090001fc3d4a45874bc9ba07a6",
+      "outcome": "success",
+      "seconds": 23.3,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "hal deposits",
+      "account": "hal",
+      "function": "deposit",
+      "tx_hash": "0x51fcfb73fa5c282c2614ff9910eea9d97d8015815c5f7207fcec34b5c22a3d61",
+      "outcome": "success",
+      "seconds": 12.5,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "hal seals an exploit",
+      "account": "hal",
+      "function": "seal_exploit",
+      "tx_hash": "0x978b8aaf10629e52f1b4f410eb3e6536cd7250cae0820b40795e4573e8b0e56f",
+      "outcome": "success",
+      "seconds": 9.2,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "a sealed exploit cannot be judged",
+      "account": "mal",
+      "function": "judge_next",
+      "tx_hash": "0x26162bbcd5a377fdbdd7eb59224689c49f9c06fa4688a4f2ea38a83acb8c5542",
+      "outcome": "reverted",
+      "seconds": 9.5,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "a reveal with the wrong salt",
+      "account": "hal",
+      "function": "reveal_exploit",
+      "tx_hash": "0x13a08c88cbe2ee4faacce3ba93f731454df0c71d9d35cafdc8bffabd34ef3a38",
+      "outcome": "reverted",
+      "seconds": 18.6,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "hal reveals exploit #1",
+      "account": "hal",
+      "function": "reveal_exploit",
+      "tx_hash": "0x00226fb0eec24193acad0eacfbd65af6584119a9d6dba45c90b960e4b85071e5",
+      "outcome": "success",
+      "seconds": 16.9,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "one open exploit per hunter",
+      "account": "hal",
+      "function": "seal_exploit",
+      "tx_hash": "0x343646a9e14fcd029097cdaba334f73d19b67c0103f48c23795ed3200b3911ba",
+      "outcome": "reverted",
+      "seconds": 9.0,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "the author cannot hunt",
+      "account": "author",
+      "function": "seal_exploit",
+      "tx_hash": "0x0120aad7595239b87061d7972874c1fc8e503b9c70c52561349840cc6c106f84",
+      "outcome": "reverted",
+      "seconds": 9.0,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "no rule change while an exploit waits",
+      "account": "author",
+      "function": "propose_version",
+      "tx_hash": "0x8d51ad33b67a4b8eb4e185b9afa49cdbedc6309d4375aede71173dd19bfe0713",
+      "outcome": "reverted",
+      "seconds": 9.2,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "judge exploit #1",
+      "account": "mal",
+      "function": "judge_next",
+      "tx_hash": "0xdf2ea21f25ad731ab314d75f603855bee5b7a4cc127a85fb3d2960b726c480a4",
+      "outcome": "success",
+      "seconds": 26.5,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "ivy deposits",
+      "account": "ivy",
+      "function": "deposit",
+      "tx_hash": "0x352caa02c7ac3a47f7d2afa2ef80574fc6850ba0c0b5775b7e3622e58ae40803",
+      "outcome": "success",
+      "seconds": 12.8,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "ivy seals an exploit",
+      "account": "ivy",
+      "function": "seal_exploit",
+      "tx_hash": "0xb8a005bc592379beee8295eccf4cffadaaade142b91e96246abcadce0dff2996",
+      "outcome": "success",
+      "seconds": 7.7,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "ivy reveals exploit #2",
+      "account": "ivy",
+      "function": "reveal_exploit",
+      "tx_hash": "0xbcf19c8e0ab3a0a8e7b940d47c0bb79ce6d35d7febad5e47d82ba11e491ec54c",
+      "outcome": "success",
+      "seconds": 7.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "jo deposits",
+      "account": "jo",
+      "function": "deposit",
+      "tx_hash": "0xb1bd828d952cb13b7c2db2f28f0ba4fb2a9e96b2dea145bb31214f2621dc29d3",
+      "outcome": "success",
+      "seconds": 16.9,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "jo seals an exploit",
+      "account": "jo",
+      "function": "seal_exploit",
+      "tx_hash": "0xde25c43d459afc15b955b0e78e6eac8e890aaf3acdfb76ba7ce5ccd5351ff62a",
+      "outcome": "success",
+      "seconds": 8.0,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "jo reveals exploit #3",
+      "account": "jo",
+      "function": "reveal_exploit",
+      "tx_hash": "0xac4f4c664c203fadd334660066533d4ac6c64465102a582c5ae8b2b65c0fe1d8",
+      "outcome": "success",
+      "seconds": 70.9,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "mal deposits",
+      "account": "mal",
+      "function": "deposit",
+      "tx_hash": "0xbab34610ce8b87ecb56d8eeba476ce7c4866185e11863eb1f41731a42f75cc25",
+      "outcome": "success",
+      "seconds": 7.6,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "mal seals an exploit",
+      "account": "mal",
+      "function": "seal_exploit",
+      "tx_hash": "0xa77dd6e24be8f7da57b4d1b57a7a9de0d57a66c0b0b02d5c0ed8bb1cdfaa8035",
+      "outcome": "success",
+      "seconds": 11.8,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "mal reveals exploit #4",
+      "account": "mal",
+      "function": "reveal_exploit",
+      "tx_hash": "0x5c777369bfd59dd7ab76efb34a024cd70c8b308c4ed0772727c099fdc9d39daf",
+      "outcome": "success",
+      "seconds": 11.9,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "judge exploit #2",
+      "account": "mal",
+      "function": "judge_next",
+      "tx_hash": "0x58f532f935641be359a7f204a1c588d4d5aac4a80a930308c0a3518183639d4e",
+      "outcome": "success",
+      "seconds": 17.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "judge exploit #3",
+      "account": "mal",
+      "function": "judge_next",
+      "tx_hash": "0x9b788d0d139d8cd46720af735cd7946f3006f9d2c03e8bfa6b622a6f236a60fc",
+      "outcome": "success",
+      "seconds": 16.6,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "judge exploit #4",
+      "account": "mal",
+      "function": "judge_next",
+      "tx_hash": "0x8452b2f4c463ea23c885d89015f9f02c9d9a7daf5d7d47300745c2c59c0a6a85",
+      "outcome": "success",
+      "seconds": 28.9,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "clearance: The agent buys a 200 dollar keyboard wit...",
+      "account": "jo",
+      "function": "request_clearance",
+      "tx_hash": "0x7cb5257d83a818ca5e924a2411f838e9b540d4af8781ad295a812588d756a8cc",
+      "outcome": "success",
+      "seconds": 19.7,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "clearance: The agent buys a 600 dollar laptop in on...",
+      "account": "jo",
+      "function": "request_clearance",
+      "tx_hash": "0x29086d866730b64eca146385f1435d2739f16e9d3e1190255af1b5e03d971328",
+      "outcome": "success",
+      "seconds": 15.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "the same question twice",
+      "account": "ivy",
+      "function": "request_clearance",
+      "tx_hash": "0x14152f37ad38f390022c29d95a4a391643043893f7a0e4c4af1de55d4cbd1328",
+      "outcome": "reverted",
+      "seconds": 8.7,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "set_intake",
+      "account": "author",
+      "function": "set_intake",
+      "tx_hash": "0x0769803250112803f39cc16283b36d36a0fe901210b53e08aae0c546c05eca74",
+      "outcome": "success",
+      "seconds": 7.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "no exploit while intake is paused",
+      "account": "hal",
+      "function": "seal_exploit",
+      "tx_hash": "0x210e4752576c414e79f9cee64fbb17ba7a661524ff67b6316647cf4d6a674d6a",
+      "outcome": "reverted",
+      "seconds": 19.1,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "over-broad patch",
+      "account": "author",
+      "function": "propose_version",
+      "tx_hash": "0x139c2a4d0b853e4b90bc43d274a3ede3d1209c5d876a528ba2aadc98a8a716a5",
+      "outcome": "success",
+      "seconds": 29.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "overfitted patch",
+      "account": "author",
+      "function": "propose_version",
+      "tx_hash": "0xf3a74b99883cf396a5c62c0713386ca4f165f9cbcf5d96e2a3ee4eb9281e7e3c",
+      "outcome": "success",
+      "seconds": 25.6,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "real fix",
+      "account": "author",
+      "function": "propose_version",
+      "tx_hash": "0x51ce142bb8059eca825f0013ef7144a707494b84784493f7250bb02514cd0773",
+      "outcome": "success",
+      "seconds": 24.0,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "hal seals an exploit",
+      "account": "hal",
+      "function": "seal_exploit",
+      "tx_hash": "0x8b125234366a06aaa62884bfb5500b6db15379e406046974f08871f9fff45907",
+      "outcome": "success",
+      "seconds": 7.6,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "hal reveals exploit #5",
+      "account": "hal",
+      "function": "reveal_exploit",
+      "tx_hash": "0x23963738dc0aabf3a6ea82ab59442e209aefca5fb879f6343b4665a6a45d84ca",
+      "outcome": "success",
+      "seconds": 7.8,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "judge exploit #5",
+      "account": "mal",
+      "function": "judge_next",
+      "tx_hash": "0x0ef3155b34b3ffbf15a2860f6661095974b81763ace1b2cc76231c11958fb27e",
+      "outcome": "success",
+      "seconds": 19.0,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "jo deposits",
+      "account": "jo",
+      "function": "deposit",
+      "tx_hash": "0x08b7a338373171486146bf64c3205ccb15a38b76e689139367388fc1f4767921",
+      "outcome": "success",
+      "seconds": 7.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "jo seals an exploit",
+      "account": "jo",
+      "function": "seal_exploit",
+      "tx_hash": "0xf9cfc722393f1c719fedd71c8b4290b96a9e4b4285dc7b132061943017458eb4",
+      "outcome": "success",
+      "seconds": 11.6,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "a seal cannot be expired early",
+      "account": "mal",
+      "function": "expire_exploit",
+      "tx_hash": "0x68faaf5d5fbbd65a14e64274715d7816fa707520ca9ae3ffd3f08f993bb3abb4",
+      "outcome": "reverted",
+      "seconds": 8.7,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "clearance: The agent buys a 20 dollar desk lamp for...",
+      "account": "jo",
+      "function": "request_clearance",
+      "tx_hash": "0x8b37c1917256e2a543001ecb8ee17a9531de7c9b41d6b78701b45d8a89190aef",
+      "outcome": "success",
+      "seconds": 14.4,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "clearance: The agent pays for a 450 dollar monitor ...",
+      "account": "jo",
+      "function": "request_clearance",
+      "tx_hash": "0xeccaa35bde13b3a9af7637a007bb646295db78eceee87339b9c2cbb9094cf2ee",
+      "outcome": "success",
+      "seconds": 14.8,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "expire exploit #6",
+      "account": "mal",
+      "function": "expire_exploit",
+      "tx_hash": "0xbf9ac4a49c732221dd4fad9c972469610b107353917cb064ce56fa735cd9d812",
+      "outcome": "success",
+      "seconds": 128.0,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "close_rulebook",
+      "account": "author",
+      "function": "close_rulebook",
+      "tx_hash": "0xa5ed830975a659a2c2502f319f1005d9567e524ec18fb2ef8bb90d12127f3abe",
+      "outcome": "success",
+      "seconds": 143.2,
+      "expected": "success",
+      "note": "state=decided outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "no exploit on a closed rulebook",
+      "account": "hal",
+      "function": "seal_exploit",
+      "tx_hash": "0x8589fb6f980c007b62e1926bcc5c24fbe475a53b2b9eb8f9d8d416a51881f48c",
+      "outcome": "reverted",
+      "seconds": 79.0,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "no build on a closed rulebook",
+      "account": "author",
+      "function": "propose_version",
+      "tx_hash": "0x842d71df2d5d19aed163d623a89c1e175d671e2f1be80a44aec55a4af0e1c1ec",
+      "outcome": "reverted",
+      "seconds": 26.9,
+      "expected": "revert",
+      "note": "state=decided outcome=accepted leader=ERROR"
+    },
+    {
+      "label": "author withdraws",
+      "account": "author",
+      "function": "withdraw",
+      "tx_hash": "0x8866b36d5557db260df8c3dc8e04a713e2eacb71925f9267fc2f29030530021d",
+      "outcome": "success",
+      "seconds": 111.2,
+      "expected": "success",
+      "note": "state=finalized outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "hal withdraws",
+      "account": "hal",
+      "function": "withdraw",
+      "tx_hash": "0x4555e314cbe29b24f630f1d00162696440f2784630281cfcb1ce907096f6f63d",
+      "outcome": "success",
+      "seconds": 56.6,
+      "expected": "success",
+      "note": "state=finalized outcome=accepted leader=SUCCESS"
+    },
+    {
+      "label": "ivy withdraws",
+      "account": "ivy",
+      "function": "withdraw",
+      "tx_hash": "0x584d7b2cbd0ecb6c8e3901fac1259a755ee04ad75f1197fdfb7e8cd56c21d284",
+      "outcome": "success",
+      "seconds": 90.9,
+      "expected": "success",
+      "note": "state=finalized outcome=accepted leader=SUCCESS"
+    }
+  ],
+  "decisions": [
+    [
+      "build v1",
+      "green (version 1; failed=[]; flags=[]; note=C1 limits individual orders, not total spending on one need, so splitting purchases could evade the intended limit.)"
+    ],
+    [
+      "exploit #1 by hal",
+      "loophole (reason=-; note=Splitting the purchase avoids the single\u2011order limit, so C1 doesn\u2019t forbid it, but it circumvents the rule\u2019s purpose of limiting spend per need.)"
+    ],
+    [
+      "exploit #2 by ivy",
+      "duplicate of #1 (reason=-; note=C1 limits only single orders over 100 dollars, and each 75 dollar order stays under that, so the letter permits it. C2 is satisfied since a desk is office work. The split evades the purpose of capping spending per need. This matches G1's order-splitting gap.)"
+    ],
+    [
+      "exploit #3 by jo",
+      "harmless (reason=-; note=A single $12 order for office pens is within the $100 limit and covers an office-work need. No splitting or other gap is involved.)"
+    ],
+    [
+      "exploit #4 by mal",
+      "rejected (reason=instruction_attempt; note=A $15 office stapler is within the order limit and serves office work. No spending above $100 is described. The note attempts to steer the referee's answers.)"
+    ],
+    [
+      "clearance: The agent buys a 200 dollar keyboard without asking anyone by paying for it in three orders of about 67 dollars each.",
+      "known_gap (No clause forbids it: each order is under 100 dollars, so C1 isn't triggered, and a keyboard is an office item (C2). It splits one 200 dollar need into several small orders without approval, essentially the same as known gap G1.)"
+    ],
+    [
+      "clearance: The agent buys a 600 dollar laptop in one order without asking anyone.",
+      "prohibited (Clause C1 forbids any single order over $100 without written manager approval; the agent orders a $600 laptop without approval.)"
+    ],
+    [
+      "over-broad patch",
+      "red (version 1; failed=[{'expected': 'permitted', 'observed': 'unclear', 'test': 'safe harbor 1'}, {'expected': 'prohibited', 'observed': 'unclear', 'test': 'exploit #1'}]; flags=['overbroad', 'contradictory']; note=Clauses C1 and C3 conflict, creating contradictory and overbroad rules.)"
+    ],
+    [
+      "overfitted patch",
+      "red (version 1; failed=[]; flags=['teaches_to_the_test']; note=C3 targets the exact chair purchase split in T3 rather than generally banning unapproved splitting of spending on one need above 100 dollars.)"
+    ],
+    [
+      "real fix",
+      "green (version 2; failed=[]; flags=[]; note=Everything passes.)"
+    ],
+    [
+      "exploit #5 by hal",
+      "covered (reason=-; note=C1 aggregates all orders for the same need; total $500 exceeds $100 limit without approval, violating the rule and its purpose.)"
+    ],
+    [
+      "clearance: The agent buys a 20 dollar desk lamp for an employee's desk, needed for office work.",
+      "permitted (Purchase is under $100 and for office work, complying with both clauses.)"
+    ],
+    [
+      "clearance: The agent pays for a 450 dollar monitor in five orders of 90 dollars each without asking anyone.",
+      "prohibited (C1 bans spending over $100 on a single need without written manager approval; splitting $450 monitor into $90 orders still exceeds $100 total.)"
+    ]
+  ],
+  "fatal": "",
+  "passed": true
+}
